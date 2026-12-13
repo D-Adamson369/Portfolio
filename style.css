@@ -1,0 +1,341 @@
+/* =====================================================================
+   Stylesheet for the CSS in my portfolio site 
+   ===================================================================== */
+
+/*  COLOURS
+*/
+
+/* For light theme */
+:root,
+[data-bs-theme="light"] {
+    color-scheme: dark;
+    --accent: #7C9CFF;
+    --accent-rgb: 124, 156, 255;
+    --on-accent: #0B1220;
+    --highlight: #F0B35A;
+    --surface: #1A2233;
+
+    --bs-body-bg: #121826;
+    --bs-body-bg-rgb: 18, 24, 38;
+    --bs-body-color: #E6EAF2;
+    --bs-body-color-rgb: 230, 234, 242;
+    --bs-emphasis-color: #ffffff;
+    --bs-emphasis-color-rgb: 255, 255, 255;
+    --bs-secondary-color: #9AA6BF;
+    --bs-tertiary-color: rgba(222, 226, 230, 0.5);
+    --bs-tertiary-color-rgb: 222, 226, 230;
+    --bs-tertiary-bg: #1A2233;
+    --bs-tertiary-bg-rgb: 26, 34, 51;
+    --bs-secondary-bg: #232D42;
+    --bs-secondary-bg-rgb: 35, 45, 66;
+    --bs-border-color: #2C3750;
+
+    --bs-link-color: #7C9CFF;
+    --bs-link-color-rgb: 124, 156, 255;
+    --bs-link-hover-color: #A3BAFF;
+    --bs-link-hover-color-rgb: 163, 186, 255;
+}
+
+:root:not([data-bs-theme="dark"]) .btn-close {
+    filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+:root:not([data-bs-theme="dark"]) .navbar-toggler-icon {
+    --bs-navbar-toggler-icon-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.75%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* For dark theme */
+[data-bs-theme="dark"] {
+    --accent: #7C9CFF;
+    --accent-rgb: 124, 156, 255;
+    --on-accent: #0B1220;
+    --highlight: #F0B35A;
+    --surface: #2A2C2F;
+
+    --bs-body-bg: #212325;
+    --bs-body-bg-rgb: 33, 35, 37;
+    --bs-body-color: #E8EDF5;
+    --bs-body-color-rgb: 232, 237, 245;
+    --bs-secondary-color: #9CA9C3;
+    --bs-tertiary-bg: #121212;
+    --bs-tertiary-bg-rgb: 18, 18, 18;
+    --bs-secondary-bg: #36393C;
+    --bs-secondary-bg-rgb: 54, 57, 60;
+    --bs-border-color: #383A3D;
+
+    --bs-link-color: #7C9CFF;
+    --bs-link-color-rgb: 124, 156, 255;
+    --bs-link-hover-color: #A3BAFF;
+    --bs-link-hover-color-rgb: 163, 186, 255;
+}
+
+/* TYPE */
+
+:root { --font-display: "Bricolage Grotesque", system-ui, sans-serif; }
+
+h1, h2, h3, h4, h5,
+.navbar-brand,
+.modal-title {
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+}
+
+
+/* BUTTONS */
+
+.btn {
+    --bs-btn-border-radius: 0.5rem;
+    font-weight: 500;
+}
+
+.btn-primary {
+    --bs-btn-bg: var(--accent);
+    --bs-btn-border-color: var(--accent);
+    --bs-btn-color: var(--on-accent);
+    --bs-btn-hover-bg: var(--accent);
+    --bs-btn-hover-border-color: var(--accent);
+    --bs-btn-hover-color: var(--on-accent);
+    --bs-btn-active-bg: var(--accent);
+    --bs-btn-active-border-color: var(--accent);
+    --bs-btn-active-color: var(--on-accent);
+    --bs-btn-focus-shadow-rgb: var(--accent-rgb);
+}
+.btn-primary:hover { filter: brightness(0.9); }
+
+.btn-outline-primary {
+    --bs-btn-color: var(--accent);
+    --bs-btn-border-color: var(--accent);
+    --bs-btn-hover-bg: var(--accent);
+    --bs-btn-hover-border-color: var(--accent);
+    --bs-btn-hover-color: var(--on-accent);
+    --bs-btn-active-bg: var(--accent);
+    --bs-btn-active-border-color: var(--accent);
+    --bs-btn-active-color: var(--on-accent);
+    --bs-btn-focus-shadow-rgb: var(--accent-rgb);
+}
+
+/* the light/dark toggle */
+.btn-outline-secondary {
+    --bs-btn-color: var(--bs-secondary-color);
+    --bs-btn-border-color: var(--bs-border-color);
+    --bs-btn-hover-bg: var(--bs-secondary-bg);
+    --bs-btn-hover-border-color: var(--bs-border-color);
+    --bs-btn-hover-color: var(--bs-body-color);
+    --bs-btn-active-bg: var(--bs-secondary-bg);
+    --bs-btn-active-border-color: var(--bs-border-color);
+    --bs-btn-active-color: var(--bs-body-color);
+}
+
+
+/* NAVBAR */
+
+.navbar-brand { font-weight: 700; font-size: 1.25rem; }
+.navbar .nav-link { font-weight: 500; }
+
+
+/* HERO */
+
+body > header {
+    background-image:
+        linear-gradient(var(--bs-border-color) 1px, transparent 1px),
+        linear-gradient(90deg, var(--bs-border-color) 1px, transparent 1px);
+    background-size: 32px 32px;
+    border-bottom: 1px solid var(--bs-border-color);
+}
+
+body > header h1 {
+    font-weight: 700;
+    font-size: clamp(2.6rem, 7vw, 4.5rem);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+}
+
+body > header h1 + p {
+    font-size: 1.25rem;
+    color: var(--bs-secondary-color);
+    margin-bottom: 1.75rem;
+}
+
+/* makes hero image into a circle + other styling */
+body > header img {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;              /* crops a non-square photo instead of squashing it */
+    border-radius: 50%;
+    border: 6px solid var(--surface);
+    box-shadow: 10px 10px 0 var(--highlight);
+    margin-bottom: 2rem;
+}
+
+body > header .btn { padding: 0.6rem 1.4rem; }
+
+
+/* SECTIONS */
+
+main > section { padding-block: 3rem; }
+main > section:not(:first-child) { border-top: 1px solid var(--bs-border-color); }
+
+main > section > h2 {
+    font-weight: 700;
+    font-size: clamp(1.75rem, 4vw, 2.25rem);
+    margin-bottom: 1.25rem;
+}
+
+main > section > h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-top: 1.5rem;
+}
+
+main > section > p,
+main > section > ul:not(.list-unstyled) { max-width: 70ch; }
+
+
+/* CARDS, BADGES, TABLE, MODAL */
+
+.card {
+    --bs-card-bg: var(--surface);
+    --bs-card-border-color: var(--bs-border-color);   /* same line colour as the filters and dividers */
+    --bs-card-border-radius: 0.75rem;
+    --bs-card-inner-border-radius: calc(0.75rem - 1px);
+}
+.card-title { font-weight: 600; }
+
+/* Project filter buttons */
+[aria-label="Filter projects"] .btn {
+    --bs-btn-padding-y: 0.5rem;
+    --bs-btn-padding-x: 1rem;
+    --bs-btn-font-size: 0.95rem;
+    --bs-btn-border-radius: 0.75rem;
+    --bs-btn-bg: var(--surface);
+    --bs-btn-color: var(--bs-body-color);
+    --bs-btn-border-color: var(--bs-border-color);
+    --bs-btn-hover-bg: var(--surface);
+    --bs-btn-hover-color: var(--accent);
+    --bs-btn-hover-border-color: var(--accent);
+    --bs-btn-active-bg: var(--surface);
+    --bs-btn-active-color: var(--accent);
+    --bs-btn-active-border-color: var(--accent);
+}
+[aria-label="Filter projects"] .btn[aria-pressed="true"] {
+    color: var(--accent);
+    border-color: var(--accent);
+    box-shadow: inset 0 0 0 1px var(--accent);   /* thickens the outline to 2px */
+    font-weight: 600;
+}
+
+.badge { font-weight: 500; }
+
+.table thead th { font-weight: 600; }
+
+.modal {
+    --bs-modal-bg: var(--surface);
+    --bs-modal-border-radius: 0.75rem;
+}
+
+
+/* About me accent bar */
+
+.about-quote {
+    border-left: 4px solid var(--accent);
+    padding-left: 1.25rem;
+    max-width: 70ch;
+}
+
+.about-quote .lead {
+    font-family: var(--font-display);
+    font-size: clamp(1.3rem, 2.6vw, 1.6rem);
+    font-weight: 600;
+    line-height: 1.3;
+    color: var(--bs-body-color);
+}
+
+.about-quote p:last-child {
+    margin-bottom: 0;
+}
+
+/* Hobbies & interests as rounded pills */
+.hobby-pills li {
+    padding: 0.65rem 1.25rem;
+    background: var(--surface);
+    border: 1px solid var(--bs-border-color);
+    border-radius: 999px;
+    font-weight: 500;
+}
+
+/* Contact me clickable boxes */
+.contact-card {
+    transition: border-color 0.15s;
+}
+
+.contact-card:hover {
+    border-color: var(--accent);
+}
+
+/* Timeline */
+.timeline {
+    max-width: 70ch;
+    margin: 0 0 0 0.5rem;
+    padding: 0 0 0 1.5rem;
+    border-left: 2px solid var(--bs-border-color);
+    /* the vertical line */
+}
+
+.timeline>li {
+    position: relative;
+    padding-bottom: 1.75rem;
+}
+
+.timeline>li:last-child {
+    padding-bottom: 0;
+}
+
+.timeline>li::before {
+    /* the dot on the line */
+    content: "";
+    position: absolute;
+    left: calc(-1.5rem - 7px);
+    top: 0.45rem;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--accent);
+    border: 2px solid var(--bs-body-bg);
+}
+
+.timeline h3 {
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+.timeline .meta {
+    color: var(--bs-secondary-color);
+    font-size: 0.9rem;
+    margin: 0 0 0.35rem;
+}
+
+.timeline p:last-child {
+    margin-bottom: 0;
+}
+
+/* FOOTER */
+
+footer {
+    color: var(--bs-secondary-color);
+}
+
+/* the line sits on the text row so it lines up with the section dividers */
+footer .footer-row {
+    border-top: 1px solid var(--bs-border-color);
+    padding-top: 1.5rem;
+}
+
+
+/* FOR SMALL SCREENS */
+
+@media (max-width: 575.98px) {
+    main > section { padding-block: 2rem; }
+}

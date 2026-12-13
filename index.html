@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dillon Adamson | Portfolio </title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&display=swap" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation bar -->
+    <nav class="navbar navbar-expand-xl sticky-top bg-body-tertiary border-bottom" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="#top">Dillon Adamson</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-xl-center">
+                    <li class="nav-item"><a class="nav-link" href="#About">About me</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#Education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#Projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#WorkExperience">Work Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#Skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#AwardsCertifications">Awards & Certifications</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#Contact">Contact Me</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#Hobbies">Hobbies</a></li>
+                </ul>
+                <button type="button" class="btn btn-outline-secondary ms-xxl-3 mt-2 mt-xxl-0" id="themeToggle">Dark mode</button>
+                <button type="button" class="btn btn-primary ms-xl-3 mt-2 mt-xl-0" data-bs-toggle="modal" data-bs-target="#contactModal">Contact info</button>
+            </div>
+        </div>
+    </nav>
+
+    <header>
+        <div class="container text-center py-5">
+            <h1>Dillon Adamson</h1>
+            <p>Computing with Machine Learning and AI student at TU Dublin</p>
+            <img src="profile.jpg" width="300" height="300" alt="Profile of Dillon Adamson">
+            <p>
+                <a class="btn btn-primary" href="#Projects">See my projects</a>
+                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#contactModal">Contact me</button>
+            </p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="About">
+            <h2>About me</h2>
+            <div class="about-quote">
+                <p class="lead">Hi! I'm Dillon and I'm a computing student with a big interest in all things computers!</p>
+            <p>I enjoy learning how things work from the inside and enjoy exploring systems. I also like to take what I've learned and be able to use those in my own future projects.</p>
+            </div>
+            <p class="mt-4"><span class="badge bg-body-secondary text-body border fs-6">I'm open to both graduate roles and internships</span></p>
+        </section>
+
+          <section id="Education">
+            <h2>
+                Education
+            </h2>
+            <p>
+            I am currently studying Computing with Machine Learning and AI at TU Dublin. <br>
+            from 2022 to 2027
+            </p>
+            <h3>Module Grades</h3>
+        </section>
+
+        <section id="Projects" class="py-5">
+            <h2>My Projects</h2>
+            <div class="d-flex flex-wrap gap-2 mb-3" role="group" aria-label="Filter projects">
+                <button type="button" class="btn btn-sm btn-outline-dark" onclick="showProjects('All')">All</button>
+                <button type="button" class="btn btn-sm btn-outline-dark" onclick="showProjects('Machine learning')">Machine learning</button>
+                <button type="button" class="btn btn-sm btn-outline-dark" onclick="showProjects('Deep learning')">Deep learning</button>
+                <button type="button" class="btn btn-sm btn-outline-dark" onclick="showProjects('Visualisation')">Visualisation</button>
+                <button type="button" class="btn btn-sm btn-outline-dark" onclick="showProjects('Hackathon')">Hackathon</button>
+                <button type="button" class="btn btn-sm btn-outline-dark" onclick="showProjects('Internship')">Internship</button>
+            </div>
+            <p class="text-secondary" id="projectCount" role="status"></p>
+            <div class="row g-4" id="projectGrid"></div>
+        </section>
+
+        <section id="WorkExperience">
+            <h2>Work Experience &amp; Volunteering</h2>
+            <ol class="timeline list-unstyled">
+                <li>
+                    <h3>Bar Staff, Traders Bar and Lounge</h3>
+                    <p class="meta">April 2024 to Sep 2025</p>
+                    <p>Took patrons food orders within the bar and ensured they had a good experience.</p>
+                </li>
+                <li>
+                    <h3>Intern, Amazon Web Services</h3>
+                    <p class="meta">Feb 2026 to Aug 2026</p>
+                    <p>Built the Hospital Live Translator, a system that uses AWS technology to translate patients' speech and assess their needs.</p>
+                </li>
+                <li>
+                    <h3>Volunteer, Esports Org</h3>
+                    <p class="meta">Jan 2026 to Present</p>
+                    <p>Assist in the day to day runnings of a competitive org to ensure events run smoothly.</p>
+                </li>
+            </ol>
+        </section>
+
+        <section id="Skills">
+            <h2>
+                Skills
+            </h2>
+            <p>
+            Below is a list of my skills:
+            </p>
+            <ul class="list-unstyled d-flex flex-wrap gap-2">
+                <li class="badge text-bg-light border fs-6">Python</li>
+                <li class="badge text-bg-light border fs-6">Java</li>
+                <li class="badge text-bg-light border fs-6">C++</li>
+                <li class="badge text-bg-light border fs-6">HTML</li>
+                <li class="badge text-bg-light border fs-6">CSS</li>
+                <li class="badge text-bg-light border fs-6">JavaScript</li>
+                <li class="badge text-bg-light border fs-6">SQL</li>
+                <li class="badge text-bg-light border fs-6">Machine Learning</li>
+                <li class="badge text-bg-light border fs-6">AWS</li>
+                <li class="badge text-bg-light border fs-6">Excel</li>
+                <li class="badge text-bg-light border fs-6">Assembly</li>
+                <li class="badge text-bg-light border fs-6">Oracle DB</li>
+            </ul>
+        </section>
+
+        <div id="AwardsCertifications" class="row g-4 py-5">
+            <h2>Awards & Certifications</h2>
+            <section id="Awards" class="col-md-6">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h2 class="h4 card-title">Awards</h2>
+                        <ul>
+                            <li>Most innovative project - Tallaght University Hospital Hackathon challenge</li>
+                            <li>Best Design award - Tallaght University Hospital Hackathon challenge</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="Certifications" class="col-md-6">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h2 class="h4 card-title">Certifications</h2>
+                        <ul>
+                            <li>AWS Certified Cloud Practitioner</li>
+                            <li>AWS Certified AI Practitioner</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <section id="Contact">
+            <h2>Contact Me</h2>
+            <p>I am open to graduate roles and internships. If you would like to get in contact with me, email is the quickest way to reach me.</p>
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <div class="card contact-card h-100">
+                        <div class="card-body">
+                            <p class="small text-secondary mb-1">Email</p>
+                            <a class="stretched-link fs-5" href="mailto:dadamson369@gmail.com">dadamson369@gmail.com</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card contact-card h-100">
+                        <div class="card-body">
+                            <p class="small text-secondary mb-1">LinkedIn</p>
+                            <a class="stretched-link fs-5" href="https://www.linkedin.com/in/dillon-adamson/">linkedin.com/in/dillon-adamson</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="Hobbies">
+            <h2> Some of my Hobbies &amp; Interests</h2>
+            <ul class="hobby-pills list-unstyled d-flex flex-wrap gap-3 mb-0">
+                <li>Rhythm games</li>
+                <li>Esports</li>
+                <li>Music Production</li>
+                <li>Playing Chess</li>
+                <li>Badminton</li>
+                <li>Learning new things</li>
+                <li>Lost media</li>
+            </ul>
+        </section>
+
+    </main>
+
+   <footer class="container py-4">
+        <div class="footer-row d-flex flex-wrap justify-content-between gap-2">
+            <span>Dillon Adamson · 2026</span>
+            <a href="#top">Back to top</a>
+        </div>
+    </footer>
+</body>
+
+// Scripts section below
+
+<script>
+
+// List of projects with their details for the project display
+const projects = [
+    { title: "Final Year Project: renewable energy forecasting", type: "Machine learning", year: "Year 4",
+      desc: "An AI model that predicts a European country's renewable energy production for next month.",
+      tags: ["Python", "Forecasting"] },
+    { title: "Ore image classification", type: "Deep learning", year: "Year 4",
+      desc: "An AI model that identifies different types of ore from images.",
+      tags: ["CNN", "Python"]  },
+    { title: "Steam game data dashboard", type: "Visualisation", year: "Year 4",
+      desc: "A dashboard that visualises Steam game data.",
+      tags: ["Dashboard", "Data visualisation"] },
+    { title: "Hackathon Project: Automatic Call bell", type: "Hackathon", year: "Year 3",
+      desc: "A system of microbits that automatically rings a call bell if the patient is in distress and cannot communicate.",
+      tags: ["Microbits", "C++"] },
+    { title: "Hackathon Project: BleedLess", type: "Hackathon", year: "Year 2",
+      desc: "A system that uses a barcode scanner to track medication stock, expiration dates and usage.",
+      tags: ["Python"] },
+    { title: "Hospital Live Translator", type: "Internship", year: "Year 3",
+      desc: "A system that uses AWS technology to assess patient needs by translating their speech and assisting them with their needs.",
+      tags: ["AWS"] },
+];
+
+// Makes each individual project card for the project display
+function makeCard(p) {
+    // Create badges for each tag in the above project object
+    let badges = "";
+    for (const tag of p.tags) {
+        badges += `<span class="badge text-bg-light border me-1">${tag}</span>`;
+    }
+    // Return the HTML for the project card
+    return `
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100">
+                <div class="card-body">
+                    <p class="text-secondary small mb-1">${p.type} · ${p.year}</p>
+                    <h3 class="card-title h5">${p.title}</h3>
+                    <p class="card-text">${p.desc}</p>
+                    <p>${badges}</p>
+                </div>
+            </div>
+        </div>`;
+}
+
+// Show only the projects that match the filter
+function showProjects(type) {
+    let html = "";
+    let shown = 0;
+
+    for (const p of projects) {
+        if (type === "All" || p.type === type) {
+            html += makeCard(p);
+            shown++;
+        }
+    }
+
+    document.getElementById("projectGrid").innerHTML = html;
+    document.getElementById("projectCount").textContent =
+        "Showing " + shown + " of " + projects.length + " projects. Filter: " + type;
+
+    // Mark the chosen filter button so the page can style it
+    const buttons = document.querySelectorAll('[aria-label="Filter projects"] button');
+    for (const b of buttons) {
+        b.setAttribute("aria-pressed", b.textContent.trim() === type);
+    }
+}
+
+
+showProjects("All");
+
+// Light / dark mode toggle
+const themeButton = document.getElementById("themeToggle");
+
+function setTheme(theme) {
+    document.documentElement.setAttribute("data-bs-theme", theme);
+    themeButton.textContent = theme === "dark" ? "Light mode" : "Dark mode";
+    localStorage.setItem("theme", theme);
+}
+
+setTheme(localStorage.getItem("theme") || "light");
+
+themeButton.addEventListener("click", () => {
+    const current = document.documentElement.getAttribute("data-bs-theme");
+    setTheme(current === "dark" ? "light" : "dark");
+});
+
+</script>
+
+<!-- Contact Modal -->
+    <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title h4" id="contactTitle">Contact me here!</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Email: <a href="mailto:dadamson369@gmail.com">dadamson369@gmail.com</a></p>
+                    <p>LinkedIn: <a href="https://www.linkedin.com/in/dillon-adamson/">Dillon Adamson</a></p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
